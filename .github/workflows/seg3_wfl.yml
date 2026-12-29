@@ -1,30 +1,34 @@
+
 name: seg3_wf_wl3
-on: 
+
+on:
   workflow_dispatch:
+
 jobs:
   jobs01:
     runs-on: ubuntu-latest
-    steps: 
+    steps:
       - name: Welcome Step
         run: echo "Welcome to the very first wf"
+
   jobs02:
     runs-on: ubuntu-latest
     steps:
-    - name: step 01
-      run: echo "Step 01 in job 2"
-    -name check sw installations
-      run: |
-        git --version
-        node --version
-        npm --version
+      - name: Step 01
+        run: echo "Step 01 in job 2"
+
+      - name: Check software installations
+        run: |
+          git --version
+          node --version
+          npm --version
+
   jobs03:
     runs-on: ubuntu-latest
     steps:
-    - name: Third job step 01
-      run: |
-        echo "${{github.actor}}"
-        echo "${{github.repository}}"
-        echo "${{github.sha}}"
-        echo "${{runner.os}}"
-      
-
+      - name: Third job step 01
+        run: |
+          echo "${{ github.actor }}"
+          echo "${{ github.repository }}"
+          echo "${{ github.sha }}"
+          echo "${{ runner.os }}"
