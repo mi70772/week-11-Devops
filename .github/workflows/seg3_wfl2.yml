@@ -1,0 +1,9 @@
+name: seg3_wf_wl3
+on: 
+  workflow_dispatch:
+jobs:
+  jobs02:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Welcome Step
+        run: echo "Welcome to the very second wf"
