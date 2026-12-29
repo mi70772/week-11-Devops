@@ -7,3 +7,14 @@ jobs:
     steps: 
       - name: Welcome Step
         run: echo "Welcome to the very first wf"
+  jonbs02:
+    runs-on: ubuntu-latest
+    steps:
+      - name: step 01
+      run: echo "Step 01 in job 2"
+      -name check sw installations
+      run:
+        git --version
+        node --version
+        npm --version
+
